@@ -1,0 +1,13 @@
+# E000042 protocol. No tuning stage: every arm trains with the configuration found by the r2 tuning of E000013-r2 (borrowed, unchanged, in configs/borrowed/).
+epochs: 30
+batch_size: 256
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+arms: [dense, dense_tern, wht, wht_tern]
+attack:
+  n_images: 2000                 # first 2000 test images, same for every arm and seed
+  eps_255: [1, 2, 4, 8]          # L-infinity radius in 1/255 pixel units
+  fgsm: true
+  pgd: {steps: 20, restarts: 3, step_factor: 2.5}    # step = 2.5 * eps / steps, random start, worst case over restarts per image
+  temperature: {T: 10.0, eps_255: [2, 4]}             # PGD on logits / T (counters softmax saturation / gradient masking)
+  transfer: {source: dense, eps_255: [2, 4]}          # PGD crafted on the dense model of the SAME seed, evaluated on every arm
+  primary: {attack: pgd, eps_255: 2}

@@ -1,0 +1,21 @@
+{
+  "title": "E000042: Adversarial robustness (FGSM, PGD, transfer) of Walsh-Hadamard and ternary heads against dense heads (CIFAR-10)",
+  "upload_type": "dataset",
+  "description": "Fixed-structure and low-bit classifier heads are cheaper than dense heads and lose little clean accuracy, but their effect on adversarial robustness was unknown for the Walsh-Hadamard head, and quantized networks are known for gradient masking. We trained 10 CIFAR-10 models per arm (dense, ternary dense, Walsh-Hadamard, ternary Walsh-Hadamard; configurations of E000013-r2) and attacked 2 000 test images with FGSM and PGD-20 with 3 restarts (epsilon 1, 2, 4, 8 / 255), a temperature-scaled PGD and a transfer attack from the dense model. At epsilon 2/255 the Walsh-Hadamard heads were within 2.0 pp of the dense heads (-0.55 and -0.62 pp, TOST-equivalent), but all arms were close to zero robust accuracy (2.1-3.1%). At 1/255 the structured and ternary heads were 2.6-3.1 pp worse (exploratory). No gradient masking was found. Code in this record is released under the MIT License; text and results under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Gomes de Barros, Vinicius",
+      "orcid": "0009-0008-5124-9603"
+    }
+  ],
+  "keywords": [
+    "adversarial robustness",
+    "gradient masking",
+    "structured layers",
+    "ternary weights",
+    "negative results"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "publication_date": "2026-12-24"
+}

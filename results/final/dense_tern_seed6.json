@@ -1,0 +1,8 @@
+{
+ "arm": "dense_tern",
+ "seed": 6,
+ "acc": 89.08,
+ "train_seconds": 68.06277316100022,
+ "diverged": false,
+ "final_loss": 0.20907753705978394
+}

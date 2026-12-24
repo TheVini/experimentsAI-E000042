@@ -1,0 +1,8 @@
+{
+ "arm": "wht_tern",
+ "seed": 9,
+ "acc": 88.53,
+ "train_seconds": 69.37011846200039,
+ "diverged": false,
+ "final_loss": 0.1990586519241333
+}

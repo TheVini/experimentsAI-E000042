@@ -1,0 +1,8 @@
+start 21:31Z
+sync exit=0
+smoke exit=0
+train exit=0 secs=2946
+attack exit=1 secs=3003
+analyze exit=0 secs=3060
+attack-retry exit=0 secs=2516
+analyze2 exit=0
